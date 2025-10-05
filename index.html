@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Floating Disco Playground</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>🎬 Drag & Spawn Images!</h2>
+
+<footer>🐍 Spawn multiple images, drag, throw, and watch them bounce 🎉</footer>
+
+<!-- Side control panel -->
+<div id="control-panel">
+  <button id="toggle-panel">⚙️</button>
+  <div id="panel-content">
+    <label for="friction">Friction: <span id="friction-value">0.99</span></label>
+    <input type="range" id="friction" min="0.975" max="1" step="0.0001" value="0.98">
+
+    <hr>
+    <button id="toggle-catalog">📂 Open Catalog</button>
+
+    <div id="catalog">
+      <div class="catalog-image" data-src="image1.png">Monke</div>
+      <div class="catalog-image" data-src="image2.jpg">Snake</div>
+      <div class="catalog-image" data-src="image3.jpeg">Dinner</div>
+      <div class="catalog-image" data-src="image4.png">Among us</div>
+      <div class="catalog-image" data-src="image5.png">Google</div>
+    </div>
+  </div>
+</div>
+
+<button id="open-panel" title="Open panel">⚙️</button>
+
+<script src="script.js"></script>
+</body>
+</html>
